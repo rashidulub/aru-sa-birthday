@@ -356,7 +356,7 @@ function renderPage() {
 function WelcomePage() {
   return `
   <div class="welcome-page page-content">
-    <div class="date-stamp">16 December 2026</div>
+    <div class="date-stamp">21 December 2026</div>
     <div class="hero-copy">
       <p class="eyebrow">The world got brighter eighteen years ago</p>
       <h1>Happiest<br/><em>16th</em> Birthday</h1>
