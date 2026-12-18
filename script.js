@@ -1,6 +1,6 @@
 /* ---------------- Configuration ---------------- */
-const PASSKEY = "04102008";
-const NAME = "SARA";
+const PASSKEY = "21122010";
+const NAME = "Aru Sa";
 const pages = [
   "Welcome",
   "Letter",
@@ -359,14 +359,14 @@ function WelcomePage() {
     <div class="date-stamp">04 October 2026</div>
     <div class="hero-copy">
       <p class="eyebrow">The world got brighter eighteen years ago</p>
-      <h1>Happiest<br/><em>18th</em> Birthday</h1>
+      <h1>Happiest<br/><em>16th</em> Birthday</h1>
       <div class="name-ribbon">${NAME}</div>
       <p class="hero-note">To my favorite person and someone who makes life a little more beautiful just by being in it.</p>
     </div>
     <div class="hero-art" aria-hidden="true">
       <div class="big-heart"><i data-lucide="heart" fill="currentColor"></i></div>
       <span class="tape tape-one"></span>
-      <span class="scribble">eighteen looks perfect on you</span>
+      <span class="scribble">sixteen looks perfect on you</span>
       <div class="mini-card mini-card-one"><i data-lucide="cake-slice"></i></div>
       <div class="mini-card mini-card-two"><i data-lucide="gift"></i></div>
     </div>
@@ -405,17 +405,20 @@ function LetterPage() {
     <div class="letter-card-wrapper">
       <article class="letter-card" id="letter-card">
         <div class="letter-card-header">
-          <div class="letter-stamp"><i data-lucide="mail-heart" size="22"></i><span>04.10</span></div>
+          <div class="letter-stamp"><i data-lucide="mail-heart" size="22"></i><span>21.12</span></div>
           <div class="letter-tag"><i data-lucide="heart" size="14" fill="currentColor"></i> Sealed with Love</div>
         </div>
         <div class="letter-body" id="letter-body">
           <p class="letter-salutation">My dearest ${NAME},</p>
-          <p>Happy 18th birthday to the person who makes my heart feel safe and my life feel full. Your smile can rescue my hardest day, and your presence turns simple moments into memories I never want to lose.</p>
-          <p>I hope this new chapter brings you gentle mornings, loud laughter, brave dreams, and every kind of happiness you deserve. I am so proud of the person you are and so excited for everything you are becoming.</p>
-          <p>Thank you for being my favorite hello, my calm, my chaos, and my most beautiful surprise.</p>
+          <p>Happy Birthday to someone who has become such a special part of my life, even without us ever meeting in person. It's funny how someone can become this close without sharing a single face-to-face moment. Yet, through our conversations, little jokes, random talks, and shared moments, you've become a friend I genuinely cherish.</p>
+          <p>I hope this new chapter brings you endless happiness, beautiful surprises, countless reasons to smile, and everything your heart wishes for. Never stop being the wonderful, kind, and amazing person you are.
+
+Although we haven't met in person yet, I truly hope that day comes soon. I can't wait for the moment when all our conversations turn into real-life memories, and we finally get to laugh and talk without a screen between us.</p>
+          <p>Until then, keep smiling, stay happy, and remember that you have a friend who genuinely wishes the best for you.</p>
           
-          <strong class="letter-sign">Always yours, with all my love.</strong>
-          <p >Your favorite headache, Rashed (whom you probably hate).</p>
+          <strong class="letter-sign">With lots of love and warm wishes.</strong>
+          <p >Your soon-to-be in-person best friend,
+Rashed ❤️</p>
         </div>
         <div class="letter-card-actions">
           <button class="letter-action-btn" id="letter-replay-btn"><i data-lucide="rotate-ccw" size="14"></i> Replay Note</button>

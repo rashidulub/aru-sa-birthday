@@ -5,7 +5,7 @@
    renders like any other chapter.
    ===================================================================== */
 (function () {
-  const NAME = "SARA";
+  const NAME = "Aru Sa";
   const ATM_BG = window.BDY_ATM_BG || "";
 
   /* small helper: run a binder right after the HTML lands in the stage */
@@ -14,7 +14,7 @@
   /* =================================================================
      CHAPTER · MEMORY ATM
      ================================================================= */
-  const PIN = "0410";
+  const PIN = "2112";
   const MEMORIES = [
     { img: "/assets/photo-1.jpg", caption: "Favorite Photo ❤️" },
     { img: "/assets/photo-2.jpg", caption: "Looking Good ✨" },
@@ -111,7 +111,7 @@
         <div class="atm-card" id="atm-card" role="button" tabindex="0">
           <span class="card-bank">PHOTO BANK</span>
           <span class="chip"></span>
-          <span class="card-name">Sara • ∞ Love</span>
+          <span class="card-name">Aru Sa • ∞ Love</span>
         </div>
         <span class="card-hint" id="card-hint">tap the card to slide it into the slot</span>
         <div class="receipt-paper hidden" id="receipt-paper"></div>
@@ -178,7 +178,7 @@
     function screenHTML() {
       switch (state.step) {
         case "insert":
-          return `<h4>WELCOME TO PHOTO BANK</h4><p>Please insert your card</p><small>Sara • 10 • 2026</small>`;
+          return `<h4>WELCOME TO PHOTO BANK</h4><p>Please insert your card</p><small>Aru Sa • 10 • 2026</small>`;
         case "reading":
           return `<h4>READING CARD…</h4><div class="atm-progress"><span style="width:${state.progress}%"></span></div><p>Please Wait…</p>`;
         case "pin":
@@ -863,7 +863,7 @@
       ctx.font = `600 ${Math.round(radius * 0.42)}px Georgia`;
       ctx.textAlign = "center";
       ctx.textBaseline = "middle";
-      if (cuts.length === 0) ctx.fillText("18", cx, cy);
+      if (cuts.length === 0) ctx.fillText("16", cx, cy);
       ctx.restore();
 
       /* candles */
@@ -1019,7 +1019,7 @@
         <p class="cut-help" id="gift-hint" style="position:static;transform:none">tap the box to accept your gift</p>
 
         <div class="gift-reveal hidden" id="gift-reveal">
-          <h3>Happy 18th Birthday, ${NAME}</h3>
+          <h3>Happy 16th Birthday, ${NAME}</h3>
           <p>
             The real gift isn’t inside this box.
 
@@ -1030,7 +1030,7 @@ I hope that when you look back at this day someday, you’ll remember how specia
 Keep all of it close to your heart—
 **no expiry, no conditions, just yours. Forever.** 🤍
 
-**Happy Birthday Saraa. 🎂✨**
+**Happy Birthday Aru Saa. 🎂✨**
 
           </p>
           <p>Consider all of it yours. Forever. No expiry, no conditions.</p>
