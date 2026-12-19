@@ -25,6 +25,7 @@
     },
     { img: "/assets/photo-5.jpg", caption: "That Look ✨" },
     { img: "/assets/photo-6.jpg", caption: "Effortless 🖤" },
+    { img: "/assets/photo-7.jpg", caption: "Beautiful 🕸️" },
   ];
   const BALANCE = [
     { label: "Smile", value: "100%", pct: 100 },
@@ -178,7 +179,7 @@
     function screenHTML() {
       switch (state.step) {
         case "insert":
-          return `<h4>WELCOME TO PHOTO BANK</h4><p>Please insert your card</p><small>Aru Sa • 10 • 2026</small>`;
+          return `<h4>WELCOME TO PHOTO BANK</h4><p>Please insert your card</p><small>Aru Sa • 12 • 2026</small>`;
         case "reading":
           return `<h4>READING CARD…</h4><div class="atm-progress"><span style="width:${state.progress}%"></span></div><p>Please Wait…</p>`;
         case "pin":
