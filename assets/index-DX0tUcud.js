@@ -22383,7 +22383,7 @@ var su = `modulepreload`,
     });
   },
   du = () => uu(() => import(`./routes-BzHYpPXZ.js`), []),
-  fu = `Happiest 18th Birthday, Aru Sa, An 8 Chapter Surprise`,
+  fu = `Happiest 17th Birthday, Aru Sa, An 8 Chapter Surprise`,
   pu = `An interactive birthday surprise: locked screen, letter, scratch card, love meter, cake, fireworks, a Memory ATM, cake cutting and a final gift.`,
   mu = {
     IndexRoute: Ec(`/`)({

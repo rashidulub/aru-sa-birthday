@@ -864,7 +864,7 @@
       ctx.font = `600 ${Math.round(radius * 0.42)}px Georgia`;
       ctx.textAlign = "center";
       ctx.textBaseline = "middle";
-      if (cuts.length === 0) ctx.fillText("16", cx, cy);
+      if (cuts.length === 0) ctx.fillText("17", cx, cy);
       ctx.restore();
 
       /* candles */
@@ -1020,7 +1020,7 @@
         <p class="cut-help" id="gift-hint" style="position:static;transform:none">tap the box to accept your gift</p>
 
         <div class="gift-reveal hidden" id="gift-reveal">
-          <h3>Happy 16th Birthday, ${NAME}</h3>
+          <h3>Happy 17th Birthday, ${NAME}</h3>
           <p>
             The real gift isn’t inside this box.
 

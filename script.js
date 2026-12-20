@@ -1,5 +1,5 @@
 /* ---------------- Configuration ---------------- */
-const PASSKEY = "21122010";
+const PASSKEY = "21122009";
 const NAME = "Aru Sa";
 const pages = [
   "Welcome",
@@ -174,7 +174,7 @@ function loadingScreenHTML() {
       <span class="orbit orbit-two"><i data-lucide="sparkles" size="15"></i></span>
     </div>
     <h2>Unlocking your little universe</h2>
-    <p>Gathering hugs, wishes and eighteen tiny stars</p>
+    <p>Gathering hugs, wishes and seventeen tiny stars</p>
     <div class="loading-track"><span></span></div>
   </main>`;
 }
@@ -358,15 +358,15 @@ function WelcomePage() {
   <div class="welcome-page page-content">
     <div class="date-stamp">21 December 2026</div>
     <div class="hero-copy">
-      <p class="eyebrow">The world got brighter eighteen years ago</p>
-      <h1>Happiest<br/><em>16th</em> Birthday</h1>
+      <p class="eyebrow">The world got brighter seventeen years ago</p>
+      <h1>Happiest<br/><em>17th</em> Birthday</h1>
       <div class="name-ribbon">${NAME}</div>
       <p class="hero-note">To my favorite person and someone who makes life a little more beautiful just by being in it.</p>
     </div>
     <div class="hero-art" aria-hidden="true">
       <div class="big-heart"><i data-lucide="heart" fill="currentColor"></i></div>
       <span class="tape tape-one"></span>
-      <span class="scribble">sixteen looks perfect on you</span>
+      <span class="scribble">seventeen looks perfect on you</span>
       <div class="mini-card mini-card-one"><i data-lucide="cake-slice"></i></div>
       <div class="mini-card mini-card-two"><i data-lucide="gift"></i></div>
     </div>
